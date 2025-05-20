@@ -1,0 +1,58 @@
+.moveAnimation {
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    animation: moveTo 1.5s infinite;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    -webkit-animation-style: preserve-3d;
+}
+
+@keyframes moveTo {
+    0% {
+        transform: translate3d(0, 0px, 0);
+    }
+    25% {
+        transform: translate3d(0, -6px, 0);
+    }
+    50% {
+        transform: translate3d(0, -4px, 0);
+    }
+    75% {
+        transform: translate3d(0, -2px, 0);
+    }
+    100% {
+        transform: translate3d(0, 0px, 0);
+    }
+}
+
+.is-shulie-item1 {
+    color: rgb(240, 111, 7);
+    font-size: 14px;
+    font-weight: bold;
+    font-family: "幼圆";
+    width: 100px;
+    text-align: center;
+}
+
+.sanjiao_arrow {
+    width: 12px;
+    height: 12px;
+    border-width: 15px;
+    border-color: transparent;
+    border-top-color: rgb(240, 111, 7);
+    border-style: solid;
+    position: relative;
+    left: 28px;
+    top: 15px;
+    border-radius: 100px 100px 90px 90px;
+}
+
+.pre-topCard-list-item-line1 {
+    display: block;
+    height: 30px;
+    width: 2px;
+    margin-left: 49%;
+    margin-top: -3px;
+    background: linear-gradient(rgb(240, 111, 7), #838B8B, #333);
+}

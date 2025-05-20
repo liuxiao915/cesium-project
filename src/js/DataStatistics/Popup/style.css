@@ -1,0 +1,22 @@
+.stack-graphic-popup {
+    --padding-width: 10px;
+    text-align: center;
+    position: absolute;
+    pointer-events: none;
+}
+
+.stack-graphic-popup .stack-graphic-popup-panel {
+    padding: 10px 15px;
+    background-color: rgba(54, 54, 54, 0.6);
+    color: #fff;
+}
+
+.stack-graphic-popup .stack-graphic-popup-bottom {
+    width: 0;
+    height: 0;
+    border-top: 10px solid rgba(54, 54, 54, 0.6);
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 10px solid transparent;
+    margin: auto;
+}

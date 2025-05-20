@@ -1,0 +1,56 @@
+.gradients-label-container {
+    background-image: linear-gradient(to right, #e64dc1, #00ffc3);
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    cursor: default;
+    padding: 5px;
+    border: 1px solid #9c9944e8;
+}
+
+.gradients-label-container:hover {
+    border: 1px solid rgb(9, 255, 0);
+}
+
+.gradients-label-container::before {
+    position: absolute;
+    content: "";
+    left: 50%;
+    bottom: -30px;
+    height: 30px;
+    border-left: 1px dashed #c5e22770;
+}
+
+
+/* 简单 */
+
+.simple-label-container {
+    background: #e3eee59e;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    cursor: default;
+    padding: 5px;
+    border: 1px solid #9c9944e8;
+}
+
+.label-container-is-selected {
+    border: 2px solid yellow;
+}
+
+.label-container-is-selected::before {
+    border-left: 2px dashed yellow !important;
+}
+
+.simple-label-container:hover {
+    border: 1px solid rgb(9, 255, 0);
+}
+
+.simple-label-container::before {
+    position: absolute;
+    content: "";
+    left: 50%;
+    bottom: -30px;
+    height: 30px;
+    border-left: 1px dashed #c5e22770;
+}

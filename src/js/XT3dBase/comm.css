@@ -1,0 +1,23 @@
+.cesium-widget-credits {
+    display: none !important;
+}
+
+.xt3d-logo-container {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    user-select: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.xt3d-logo-img {
+    height: 34px;
+    width: 34px;
+}
+
+.xt3d-logo-text {
+    font-size: 22px;
+    color: white;
+}
