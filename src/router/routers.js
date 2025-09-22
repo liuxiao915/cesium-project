@@ -9,11 +9,8 @@ basicExamples.forEach(item => {
     item.items.forEach(i => {
         i.index = index;
         basicItems.push(i);
-        console.log(index + "." + i.meta.title);
         index++;
     })
 })
 
-let routes = [...basicItems];
-export { basicItems };
-export default routes;
+export default [...basicItems]

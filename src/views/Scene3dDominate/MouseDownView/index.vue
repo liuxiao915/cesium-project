@@ -21,12 +21,4 @@ export default {
   }
 };
 </script>
-<style  scoped>
-/* #cesium-container {
-  background: url("../../../static/images/backGroundImg.jpg");
-  background-size: cover; 
-  margin: 0
-} */
-
-</style>
  

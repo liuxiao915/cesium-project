@@ -21,13 +21,8 @@ export default {
 
   data() {
     return {
-      basicExamples,
-      activePath: ""
+      basicExamples
     };
-  },
-
-  methods: {
-     
   }
 };
 </script>

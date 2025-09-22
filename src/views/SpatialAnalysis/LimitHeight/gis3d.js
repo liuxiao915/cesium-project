@@ -29,7 +29,8 @@
                  requestVertexNormals: true
              }),
              imageryProvider: new Cesium.UrlTemplateImageryProvider({
-                 url: "https://a.tiles.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoibWFyc2dpcyIsImEiOiJja2Fod2xlanIwNjJzMnhvMXBkMnNqcjVpIn0.WnxikCaN2KV_zn9tLZO77A"
+                 url: appConfig.imageryProvider
+                // url: "https://a.tiles.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoibWFyc2dpcyIsImEiOiJja2Fod2xlanIwNjJzMnhvMXBkMnNqcjVpIn0.WnxikCaN2KV_zn9tLZO77A"
              })
          });
          this.viewer.scene.globe.depthTestAgainstTerrain = true; //默认为false  
