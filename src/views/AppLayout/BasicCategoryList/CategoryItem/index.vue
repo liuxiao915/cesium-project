@@ -37,6 +37,7 @@ export default {
     itemClick(item) {
       // this.$router.push(item.path);
       window.open(item.path)
+      // window.open(`${window.location.origin}/#${item.path}`)
       this.activePath = item.path;
     }
   }

@@ -12,5 +12,6 @@ basicExamples.forEach(item => {
         index++;
     })
 })
-
-export default [...basicItems]
+let routes = [...basicItems];
+export { basicItems };
+export default routes;

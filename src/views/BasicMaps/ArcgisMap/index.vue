@@ -1,6 +1,6 @@
 <template>
   <div class="app-wrapp">
-    <Cesium :options="cesiumInit.options" />
+    <div class="cesium-container" id="cesium-container"></div>
     <div class="panel">
       <div class="panel-header">Arcgis在线底图</div>
       <div class="panel-body">
@@ -17,6 +17,9 @@
 <script> 
 import cesiumInit from "./gis3d.js";
 export default {  
+  mounted() {
+    cesiumInit.init("cesium-container");
+  },
   beforeDestroy() {
     cesiumInit.destroy();
   },

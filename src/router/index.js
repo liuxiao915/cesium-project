@@ -1,22 +1,25 @@
-import { createRouter, createWebHashHistory } from 'vue-router'
-import routesList from "./routers"
-export const constantRouterMap = [
-    {
+import Vue from 'vue'
+import Router from 'vue-router'
+import routes from "./routers"
+
+Vue.use(Router)
+
+export const constantRouterMap = [{
         path: '/',
+        redirect: "/basiccategorylist",
+    }, {
+        path: '/basiccategorylist',
         name: "basiccategorylist",
         component: () =>
-            import('@/views/AppLayout/BasicCategoryList'),
+            import ('@/views/AppLayout/BasicCategoryList'),
         meta: {
             title: "基础实例"
         }
     },
-    ...routesList
+    ...routes
 ]
-const router = createRouter({
-    history: createWebHashHistory(),
+
+export default new Router({
+    mode: "history",
     routes: constantRouterMap
 })
-router.beforeEach((_to, _from, next) => {
-    next()
-})
-export default router
